@@ -1,0 +1,76 @@
+.lik{
+    padding: 5px;
+    background-color: red;
+}
+.HOME{
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 4px;
+}
+.a{
+    padding: 4px;
+    background-color: red;
+}
+a:hover{
+    text-shadow: none;
+    background-color:  #FFFFFF;
+    transition: 0,1s;
+    color: #000000;
+}
+.start_page{
+    text-align: center;
+    background-color: red;
+    padding: 100px;
+    color: #FFFFFF;
+}
+.button{
+    padding: 9px;
+    text-shadow: none;
+    background-color:  #000000;
+    transition: 0,1s;
+}
+.button:hover{
+    text-shadow: none;
+    background-color:  #FFFFFF;
+    transition: 0,1s;
+    color: black;
+}
+a{
+    font-size: none;
+    color: #FFFFFF;
+}
+.lorem_ipsum{
+    float: left;
+    margin-left: 300px;
+}
+h6{
+    color: #7a7a7a;
+}
+.Lorem_Insum{ 
+    float: right;
+    margin-right: 300px;
+}
+.ctikr{
+    margin-left: 199px;
+}
+.blok_2{
+    padding: 9px;
+    background-color: #f1f1f1f1;
+}
+h4{
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: #575757;
+    color: #FFFFFF;
+}
+.a_lar{
+    margin: 40px;
+    text-align: center;
+}
+.powered{
+    text-align: center;
+}
+.h6{
+    display: inline-block;
+}
